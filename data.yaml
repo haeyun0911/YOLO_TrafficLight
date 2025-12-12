@@ -1,0 +1,12 @@
+train: ./train/images
+val: ./val/images
+
+# 2. 총 클래스 개수 (4 + 3 + 13 = 20)
+nc: 3
+
+# 3. 마스터 클래스 이름 (ID 순서가 매우 중요!)
+names:
+  # --- 기존 COCO 클래스 (4개) ---
+  0: red
+  1: green
+  2: yellow

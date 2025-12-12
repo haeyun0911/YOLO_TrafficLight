@@ -1,0 +1,34 @@
+# master_data.yaml
+
+# 1. 새로운 train/val 경로 정의 (2단계에서 생성할 폴더)
+train: ./train/images
+val: ./val/images
+
+# 2. 총 클래스 개수 (4 + 3 + 13 = 20)
+nc: 20
+
+# 3. 마스터 클래스 이름 (ID 순서가 매우 중요!)
+names:
+  # --- 기존 COCO 클래스 (4개) ---
+  0: person
+  1: car
+  2: truck
+  3: bus
+  # --- 신호등 클래스 (3개) ---
+  4: red
+  5: green
+  6: yellow
+  # --- 표지판 클래스 (13개) ---
+  7: mand_right
+  8: forb_speed_over_10
+  9: forb_speed_over_100
+  10: forb_speed_over_130
+  11: forb_speed_over_20
+  12: forb_speed_over_30
+  13: forb_speed_over_40
+  14: forb_speed_over_5
+  15: forb_speed_over_50
+  16: forb_speed_over_60
+  17: forb_speed_over_70
+  18: forb_speed_over_80
+  19: forb_speed_over_90
